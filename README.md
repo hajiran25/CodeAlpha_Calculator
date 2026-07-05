@@ -1,4 +1,4 @@
-# CodeAlpha Calculator
+# Calculator
 
 This project is developed using HTML, CSS, and JavaScript.
 
